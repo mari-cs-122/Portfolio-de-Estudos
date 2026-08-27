@@ -1,0 +1,28 @@
+
+{
+
+    "status": "success",
+    "data": [
+        {
+            "id":1,
+            "name":"notebook lenovo",
+            "preco":3500,
+            "estoque":60,
+            "categoria":"Eletrônicos"
+        },
+        {
+            "id":2,
+            "name":"Iphone 13",
+            "preco":6500,
+            "estoque":20,
+            "categoria":"Eletrônicos"
+        },
+        {
+            "id":3,
+            "name":"tenis nike",
+            "preco":500,
+            "estoque":70,
+            "categoria":"calçados "
+        }
+    ]
+}

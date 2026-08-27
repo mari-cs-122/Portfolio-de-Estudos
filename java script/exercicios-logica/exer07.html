@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página 1</title>
+</head>
+<style>
+    body{
+        background-color: #ff8482;
+        color: #f8d8a5;
+        font-family: cursive;
+        text-align: center;
+    }
+    button{
+        background-color: #ffb294;
+        border-radius: 10px;
+        font-family: cursive;
+    }
+    input{
+        font-family: cursive;
+        background-color: #f8d8a5;
+        display: flex;
+        justify-content: center;
+        margin: 0 auto;
+        padding: 5px;
+        border-radius: 10px;
+    }
+</style>
+<body>
+    <h2>Pagina 1</h2>
+    <input type="text" id="texto" placeholder="Digte um texto:">
+    <button onclick="enviar()"> Ir para a página 2</button>
+    <script>
+        function enviar(){
+            const mensagem = document.getElementById("texto").value;
+            localStorage.setItem("mensagem", mensagem);
+            window.location.href = "exer08.html";
+        }
+    </script>
+</body>
+</html>

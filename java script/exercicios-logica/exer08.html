@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: #ff8482;
+        color: #f8d8a5;
+        font-family: cursive;
+        text-align: center;
+    }
+    button{
+        background-color: #ffb294;
+        border-radius: 5px;
+        font-family: cursive;
+    }
+    input{
+        font-family: cursive;
+        background-color: #f8d8a5;
+        display: flex;
+        justify-content: center;
+        margin: 0 auto;
+        padding: 5px;
+    }
+</style>
+<body>
+    <h2>página 2</h2>
+    <p id="texto"></p>
+    <button onclick="limpar()">Limpe seu texto!</button>
+    
+    <script>
+        const mensagem = localStorage.getItem("mensagem");
+        document.getElementById("texto").innerText = mensagem;
+
+        function limpar(){
+            const mensagem = localStorage.removeItem("mensagem");
+            window.location.href = "exer07.html";
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 id="titulo">titulo original</h2>
+    <button onclick="alterar()">alterar titulo</button>
+    <script> 
+        function alterar(){
+            const titulo = document.getElementById("titulo");
+            titulo.innerText ="titulo alterado com sucesso";
+            titulo.style.color="blue";
+        }
+    </script>
+
+</body>
+</html>

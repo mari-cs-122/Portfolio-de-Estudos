@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>  Exercício Mostrar e esconder</h2>
+    <p id="texto">Esse texto pode desaparecer</p>
+    <button onclick="esconder()">Esconder></button>
+    <button onclick="mostrar()">Mostrar</button>
+
+    <script>
+        function esconder(){
+            document.getElementById("texto").style.display="none";
+        }
+        function mostrar(){
+            document.getElementById("texto").style.display="block";
+        }
+    </script>
+   
+</body>
+</html>

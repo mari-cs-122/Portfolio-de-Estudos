@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Exercício- Criar elemento</h2>
+    <button onclick="criarParagrafo()">Adicione um paragráfo</button>
+    <div id="area"></div>
+    <script>
+        function criarParagrafo(){
+            const novo = document.createElement("p");
+            novo.innerText = "Este é um paragráfo criado dinamicamente";
+            document.getElementById("area").appendChild(novo);
+        }
+    </script>
+</body>
+</html>
